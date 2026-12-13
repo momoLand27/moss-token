@@ -2,61 +2,69 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Astro Sprout (SPROUT) | Community Token on Ethereum</title>
-<meta name="description" content="Astro Sprout (SPROUT) is a fixed-supply, zero-tax, ownerless ERC-20 community token on Ethereum.">
+<title>MOSS | Spread Like Moss</title>
+<meta name="description" content="MOSS is a community-powered meme token on Ethereum. Zero tax, no owner, fixed supply. Spread like moss.">
 <link rel="icon" href="logo.svg">
 <style>
-:root{--bg:#070b18;--panel:#0e1529;--line:#1e2a47;--text:#e6ebf5;--muted:#8b97b3;--green:#22c55e;--blue:#38bdf8;--grad:linear-gradient(135deg,#22c55e,#38bdf8)}
+:root{--bg:#050a14;--panel:#0a1322;--line:#13243c;--text:#e8f0e9;--muted:#7d8fa3;--green:#4ade80;--green2:#22c55e;--grad:linear-gradient(120deg,#16a34a,#65e572)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:10;background:rgba(7,11,24,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:10;background:rgba(5,10,20,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;letter-spacing:.2px}
-.brand img{width:32px;height:32px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:3px}
+.brand img{width:30px;height:30px}
 .links{display:flex;gap:28px;font-size:.92rem;color:var(--muted)}
 .links a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);transition:.15s}
-.btn:hover{border-color:var(--blue)}
-.btn.primary{background:var(--grad);color:#04130a;border:0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:10px;font-weight:700;font-size:.95rem;border:1px solid var(--line);transition:.15s}
+.btn:hover{border-color:var(--green)}
+.btn.primary{background:var(--grad);color:#03110a;border:0}
 .btn.primary:hover{filter:brightness(1.08)}
 .hero{position:relative;overflow:hidden;padding:96px 0 88px;border-bottom:1px solid var(--line)}
-.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 70%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 15% 25%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 45% 15%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 75% 40%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 88% 70%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 25% 80%,#fff 50%,transparent 51%);opacity:.5}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 .pill{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;color:var(--muted);margin-bottom:22px}
 .pill b{color:var(--green);font-weight:600}
-h1{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;letter-spacing:-1px;margin-bottom:20px}
+h1{font-size:clamp(2.6rem,5.5vw,4rem);line-height:1.05;letter-spacing:-1.5px;margin-bottom:20px}
 .gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:1.12rem;max-width:520px;margin-bottom:32px}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:520px;margin-bottom:32px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero-art{display:flex;justify-content:center}
-.hero-art img{width:100%;max-width:380px;filter:drop-shadow(0 30px 80px rgba(56,189,248,.25))}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.hero-art img{width:100%;max-width:360px;filter:drop-shadow(0 30px 80px rgba(74,222,128,.3))}
+.ticker{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
 .stat{padding:28px 24px;border-right:1px solid var(--line);text-align:center}
 .stat:last-child{border-right:0}
-.stat b{display:block;font-size:1.6rem;font-weight:700}
-.stat span{color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:1px}
+.stat b{display:block;font-size:1.55rem;font-weight:800}
+.stat span{color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:1px}
 section{padding:96px 0;border-bottom:1px solid var(--line)}
-.eyebrow{color:var(--green);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;margin-bottom:12px}
+.eyebrow{color:var(--green);font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:12px}
 h2{font-size:clamp(1.8rem,3.5vw,2.4rem);letter-spacing:-.5px;margin-bottom:16px}
-.sub{color:var(--muted);max-width:640px;font-size:1.05rem;margin-bottom:48px}
+.sub{color:var(--muted);max-width:660px;font-size:1.05rem;margin-bottom:48px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;transition:.15s}
+.card:hover{border-color:rgba(74,222,128,.4)}
 .card h3{font-size:1.05rem;margin-bottom:8px}
 .card p{color:var(--muted);font-size:.95rem}
-.ico{width:40px;height:40px;border-radius:10px;background:rgba(34,197,94,.12);display:grid;place-items:center;margin-bottom:18px;color:var(--green);font-weight:700}
+.ico{width:40px;height:40px;border-radius:10px;background:rgba(74,222,128,.12);display:grid;place-items:center;margin-bottom:18px;color:var(--green);font-weight:800}
 table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 td{padding:18px 24px;border-bottom:1px solid var(--line);font-size:.98rem}
 tr:last-child td{border-bottom:0}
 td:first-child{color:var(--muted);width:40%}
+td.money{color:var(--green);font-weight:600}
 .ca{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-family:ui-monospace,Menlo,monospace;font-size:.92rem;color:var(--muted)}
 .ca button{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}
+.bars{margin-top:36px}
+.bar{margin-bottom:16px}
+.bar .lbl{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:6px}
+.bar .lbl b{color:var(--green)}
+.bar .track{height:12px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar .fill{height:100%;background:var(--grad);border-radius:999px}
 .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .phase{border-top:2px solid var(--line);padding-top:20px}
 .phase.active{border-image:var(--grad) 1}
-.phase small{color:var(--green);font-weight:600;letter-spacing:1px;text-transform:uppercase;font-size:.75rem}
+.phase small{color:var(--green);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:.75rem}
 .phase h3{margin:6px 0 10px}
 .phase li{color:var(--muted);font-size:.93rem;list-style:none;padding-left:16px;position:relative;margin-bottom:6px}
 .phase li:before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--line)}
@@ -64,99 +72,113 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:12px;
 summary{cursor:pointer;font-weight:600;list-style:none}
 summary::-webkit-details-marker{display:none}
 details p{color:var(--muted);margin-top:12px}
+.meme{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.meme .q{color:var(--green);font-family:Georgia,serif;font-style:italic}
+.meme .w{color:var(--muted);font-size:.9rem}
 footer{padding:48px 0;color:var(--muted);font-size:.85rem}
 footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
 footer .disc{max-width:620px}
-@media(max-width:860px){.hero .wrap,.timeline{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.links{display:none}.hero-art{order:-1}.hero-art img{max-width:240px}}
+@media(max-width:860px){.hero .wrap,.timeline{grid-template-columns:1fr}.ticker{grid-template-columns:repeat(2,1fr)}.links{display:none}.hero-art{order:-1}.hero-art img{max-width:230px}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="#"><img src="logo.svg" alt="">Astro Sprout</a>
-  <div class="links"><a href="#about">About</a><a href="#tokenomics">Tokenomics</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
-  <a class="btn primary" href="#buy">Buy SPROUT</a>
+  <a class="brand" href="#"><img src="logo.svg" alt="">MOSS</a>
+  <div class="links"><a href="#why">Why Moss</a><a href="#tokenomics">Tokenomics</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
+  <a class="btn primary" href="#buy">Buy MOSS</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
   <div>
-    <span class="pill"><b>ERC-20</b> &nbsp;·&nbsp; Launching on Ethereum</span>
-    <h1>Small seed.<br><span class="gt">Big orbit.</span></h1>
-    <p>Astro Sprout is a community token on Ethereum, built around one idea: growth that anyone can verify. Fixed supply, zero tax and no owner keys.</p>
-    <div class="cta"><a class="btn primary" href="#buy">Get SPROUT</a><a class="btn" href="#" id="etherscan">View contract</a></div>
+    <span class="pill"><b>ERC-20</b> · Launching on Ethereum</span>
+    <h1>A rolling stone<br>gathers <span class="gt">no moss.</span></h1>
+    <p>MOSS holders don't roll. They gather. The meme token for people who stay: zero tax, no owner, fixed supply — and a community that spreads one holder at a time.</p>
+    <div class="cta"><a class="btn primary" href="#buy">Get MOSS</a><a class="btn" href="#" id="etherscan">View contract</a><a class="btn" href="#" id="twitter">Join X</a></div>
   </div>
-  <div class="hero-art"><img src="logo.svg" alt="Astro Sprout logo"></div>
+  <div class="hero-art"><img src="logo.svg" alt="MOSS logo: a moss-covered planet in orbit"></div>
 </div></header>
 
-<div class="wrap stats">
+<div class="wrap ticker">
   <div class="stat"><b>420.69B</b><span>Total supply</span></div>
   <div class="stat"><b>0%</b><span>Buy / sell tax</span></div>
   <div class="stat"><b>0</b><span>Admin keys</span></div>
-  <div class="stat"><b>18</b><span>Decimals</span></div>
+  <div class="stat"><b>100%</b><span>Community driven</span></div>
 </div>
 
-<section id="about"><div class="wrap">
-  <p class="eyebrow">About</p>
-  <h2>Built to be trusted, not managed</h2>
-  <p class="sub">The SPROUT contract is intentionally minimal. Once deployed, nobody (including the team) can change the rules, mint new tokens or freeze wallets.</p>
-  <div class="grid">
-    <div class="card"><div class="ico">01</div><h3>Ownerless</h3><p>No owner, admin or upgrade functions. The code that launches is the code that runs.</p></div>
-    <div class="card"><div class="ico">02</div><h3>Fixed supply</h3><p>All 420.69B tokens are created once at launch. There is no mint function.</p></div>
-    <div class="card"><div class="ico">03</div><h3>Zero tax</h3><p>Every transfer moves the full amount. No fees, no blacklists, no trading limits.</p></div>
+<section id="why"><div class="wrap">
+  <p class="eyebrow">Why Moss</p>
+  <h2>The meme is the machine</h2>
+  <p class="sub">Moss was Earth's first colonizer — it spread to every rock, wall and planet edge before anything else grew. That's the playbook. One phrase, one image, infinite memes.</p>
+  <div class="meme"><p class="q">"Rolling stones gather no moss. Holders gather it all."</p></div>
+  <div class="meme"><p class="q">"Moss doesn't chase the rock. Moss becomes the rock."</p></div>
+  <div class="meme"><p class="q">"First plant on Mars? Probably moss. First meme coin on Mars? Also moss."</p></div>
+  <div class="grid" style="margin-top:32px">
+    <div class="card"><div class="ico">01</div><h3>Trust is the product</h3><p>No owner, no mint, no tax, no blacklist. Every rule is enforced by code, visible on-chain forever.</p></div>
+    <div class="card"><div class="ico">02</div><h3>Aligned incentives</h3><p>90% of supply goes into public liquidity. The founder earns from trading fees and token growth — only if holders win.</p></div>
+    <div class="card"><div class="ico">03</div><h3>Built to spread</h3><p>A brand designed for memes: short name, strong image, a catchphrase anyone can remix.</p></div>
     <div class="card"><div class="ico">04</div><h3>Audited foundations</h3><p>Built on OpenZeppelin Contracts v5, the most widely used standard library for Ethereum tokens.</p></div>
   </div>
 </div></section>
 
 <section id="tokenomics"><div class="wrap">
   <p class="eyebrow">Tokenomics</p>
-  <h2>Simple and transparent</h2>
-  <p class="sub">Every figure below can be checked directly on-chain.</p>
+  <h2>Open books, on-chain</h2>
+  <p class="sub">No hidden taxes. No team wallet secrets. The monetization is public by design — verified by anyone, forever.</p>
   <table>
-    <tr><td>Name</td><td>Astro Sprout</td></tr>
-    <tr><td>Ticker</td><td>SPROUT</td></tr>
+    <tr><td>Name</td><td>Moss</td></tr>
+    <tr><td>Ticker</td><td>MOSS</td></tr>
     <tr><td>Network</td><td>Ethereum mainnet (ERC-20)</td></tr>
     <tr><td>Total supply</td><td>420,690,000,000</td></tr>
-    <tr><td>Tax</td><td>0% buy, 0% sell</td></tr>
-    <tr><td>Features</td><td>Burnable, EIP-2612 gasless approvals</td></tr>
+    <tr><td>Buy / sell tax</td><td class="money">0% — forever</td></tr>
+    <tr><td>Mint function</td><td class="money">None</td></tr>
+    <tr><td>Owner / admin keys</td><td class="money">None</td></tr>
   </table>
+  <div class="bars">
+    <div class="bar"><div class="lbl"><span>Liquidity pool — locked</span><b>90%</b></div><div class="track"><div class="fill" style="width:90%"></div></div></div>
+    <div class="bar"><div class="lbl"><span>Community growth &amp; rewards — public multisig</span><b>6%</b></div><div class="track"><div class="fill" style="width:6%"></div></div></div>
+    <div class="bar"><div class="lbl"><span>Founder — disclosed</span><b>4%</b></div><div class="track"><div class="fill" style="width:4%"></div></div></div>
+  </div>
+  <p class="sub" style="margin-top:28px;font-size:.95rem">Why holders trust it: the founder keeps 4% disclosed and a liquidity position that earns a share of trading fees. The founder profits when the community grows — not by taxing or dumping on it.</p>
   <div class="ca"><span id="ca">Contract address will be published at launch</span><button id="copy">Copy</button></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <p class="eyebrow">Roadmap</p>
-  <h2>The mission plan</h2>
+  <h2>How moss spreads</h2>
   <p class="sub">Milestones are community goals, not promises of financial return.</p>
   <div class="timeline">
-    <div class="phase active"><small>Phase 1</small><h3>Seed</h3><ul><li>Contract deployment and verification</li><li>Uniswap liquidity, LP locked</li><li>Website and socials</li></ul></div>
-    <div class="phase"><small>Phase 2</small><h3>Sprout</h3><ul><li>CoinGecko and CoinMarketCap listings</li><li>1,000 holders</li><li>Community ambassador program</li></ul></div>
-    <div class="phase"><small>Phase 3</small><h3>Orbit</h3><ul><li>10,000 holders</li><li>Brand partnerships</li><li>Community-led campaigns</li></ul></div>
-    <div class="phase"><small>Phase 4</small><h3>Moon Garden</h3><ul><li>Long-term community governance</li><li>The next seed: wherever holders take it</li></ul></div>
+    <div class="phase active"><small>Phase 1</small><h3>Seeded</h3><ul><li>Contract deployed, source verified</li><li>90% liquidity locked for 1 year</li><li>Website, X, Telegram live</li><li>First meme kit released</li></ul></div>
+    <div class="phase"><small>Phase 2</small><h3>Spreading</h3><ul><li>CoinGecko &amp; CoinMarketCap listings</li><li>1,000 holders</li><li>Community meme contests (paid in MOSS)</li><li>DEX tools integration</li></ul></div>
+    <div class="phase"><small>Phase 3</small><h3>Everywhere</h3><ul><li>10,000 holders</li><li>Influencer &amp; partnership campaigns</li><li>MOSS merch store</li></ul></div>
+    <div class="phase"><small>Phase 4</small><h3>Evergreen</h3><ul><li>Community governance via Snapshot</li><li>Treasury managed by holders</li><li>Mars. Obviously.</li></ul></div>
   </div>
 </div></section>
 
 <section id="buy"><div class="wrap">
   <p class="eyebrow">How to buy</p>
-  <h2>Get SPROUT in four steps</h2>
-  <p class="sub">Always confirm the official contract address on this page before trading.</p>
+  <h2>Gather moss in four steps</h2>
+  <p class="sub">Always verify the official contract address on this page before trading.</p>
   <div class="grid">
     <div class="card"><div class="ico">1</div><h3>Set up a wallet</h3><p>Install MetaMask, Rabby or any Ethereum wallet.</p></div>
     <div class="card"><div class="ico">2</div><h3>Add ETH</h3><p>Buy ETH on an exchange and send it to your wallet.</p></div>
-    <div class="card"><div class="ico">3</div><h3>Open Uniswap</h3><p>Connect your wallet and paste the official SPROUT contract address.</p></div>
-    <div class="card"><div class="ico">4</div><h3>Swap</h3><p>Swap ETH for SPROUT and welcome aboard.</p></div>
+    <div class="card"><div class="ico">3</div><h3>Open Uniswap</h3><p>Connect and paste the official MOSS contract address.</p></div>
+    <div class="card"><div class="ico">4</div><h3>Swap</h3><p>Trade ETH for MOSS and join the colony.</p></div>
   </div>
 </div></section>
 
 <section id="faq"><div class="wrap">
   <p class="eyebrow">FAQ</p>
   <h2>Questions</h2>
-  <details><summary>Can the team mint more tokens?</summary><p>No. The contract has no mint function and no owner. The supply is fixed forever.</p></details>
-  <details><summary>Are there any fees on transfers?</summary><p>No. SPROUT has 0% buy and sell tax.</p></details>
-  <details><summary>Is the liquidity locked?</summary><p>Liquidity pool tokens will be locked or burned at launch, and proof will be posted here.</p></details>
-  <details><summary>Is SPROUT an investment?</summary><p>No. SPROUT is a community meme token with no intrinsic value and no expectation of financial return.</p></details>
+  <details><summary>Can anyone mint more tokens?</summary><p>No. The contract has no mint function and no owner. The supply is fixed forever.</p></details>
+  <details><summary>Are there any fees on transfers?</summary><p>No. MOSS has 0% buy and sell tax, forever, enforced by code.</p></details>
+  <details><summary>How does the founder make money?</summary><p>Publicly: a disclosed 4% allocation plus trading fees from the locked liquidity position. There are no hidden mechanisms.</p></details>
+  <details><summary>Is the liquidity locked?</summary><p>Yes — pool tokens will be locked for 1 year at launch, with proof posted on this page.</p></details>
+  <details><summary>Is MOSS an investment?</summary><p>No. MOSS is a community meme token with no intrinsic value and no expectation of financial return.</p></details>
 </div></section>
 
 <footer><div class="wrap">
-  <div><a class="brand" href="#"><img src="logo.svg" alt="">Astro Sprout</a></div>
-  <p class="disc">SPROUT is a meme token created for entertainment and community purposes. It has no intrinsic value, no team-controlled functions and no expectation of financial return. Cryptocurrency is highly volatile; only use funds you can afford to lose. Nothing on this site is financial advice.</p>
+  <div><a class="brand" href="#"><img src="logo.svg" alt="">MOSS</a></div>
+  <p class="disc">MOSS is a meme token created for entertainment and community purposes. It has no intrinsic value, no team-controlled functions and no expectation of financial return. Cryptocurrency is highly volatile; only use funds you can afford to lose. Nothing on this site is financial advice.</p>
 </div></footer>
 <script>
 document.getElementById('copy').onclick=()=>{const t=document.getElementById('ca').textContent;if(t.startsWith('0x'))navigator.clipboard.writeText(t)};
