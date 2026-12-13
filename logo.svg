@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="120" y1="400" x2="400" y2="100"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-    <radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#132042"/><stop offset="1" stop-color="#070b18"/></radialGradient>
-    <clipPath id="front"><rect x="0" y="300" width="512" height="212"/></clipPath>
+    <radialGradient id="space" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#101c33"/><stop offset="1" stop-color="#050a14"/></radialGradient>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="130" y1="400" x2="400" y2="110"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#65e572"/></linearGradient>
+    <radialGradient id="planet" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#3f9d4e"/><stop offset=".55" stop-color="#166534"/><stop offset="1" stop-color="#0a3d21"/></radialGradient>
   </defs>
-  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="236" fill="none" stroke="url(#g)" stroke-width="4" opacity=".35"/>
-  <ellipse cx="256" cy="300" rx="196" ry="58" fill="none" stroke="url(#g)" stroke-width="12" opacity=".45" transform="rotate(-14 256 300)"/>
-  <path d="M256 392 V246" stroke="url(#g)" stroke-width="22" stroke-linecap="round"/>
-  <path d="M250 270 C250 200 204 152 136 148 C136 218 184 268 250 270Z" fill="url(#g)"/>
-  <path d="M262 234 C262 162 312 114 384 108 C384 182 334 232 262 234Z" fill="url(#g)"/>
-  <g clip-path="url(#front)" transform="rotate(-14 256 300)">
-    <ellipse cx="256" cy="300" rx="196" ry="58" fill="none" stroke="#070b18" stroke-width="28"/>
-    <ellipse cx="256" cy="300" rx="196" ry="58" fill="none" stroke="url(#g)" stroke-width="12"/>
+  <circle cx="256" cy="256" r="256" fill="url(#space)"/>
+  <g fill="#fff" opacity=".8">
+    <circle cx="100" cy="100" r="2.5"/><circle cx="420" cy="140" r="2"/><circle cx="440" cy="380" r="2.5"/><circle cx="70" cy="400" r="2"/><circle cx="330" cy="60" r="1.8"/><circle cx="180" cy="440" r="1.6"/>
   </g>
-  <circle cx="64" cy="348" r="18" fill="#38bdf8" stroke="#070b18" stroke-width="6"/>
+  <circle cx="256" cy="256" r="236" fill="none" stroke="url(#g)" stroke-width="4" opacity=".3"/>
+  <circle cx="256" cy="256" r="170" fill="url(#planet)" stroke="#052e16" stroke-width="8"/>
+  <path d="M256 86 a170 170 0 0 1 0 340 a120 170 0 0 0 0 -340z" fill="#020617" opacity=".28"/>
+  <g fill="#134e2f" opacity=".9"><ellipse cx="190" cy="180" rx="34" ry="22" transform="rotate(-20 190 180)"/><ellipse cx="330" cy="150" rx="26" ry="18" transform="rotate(15 330 150)"/><ellipse cx="350" cy="300" rx="36" ry="24" transform="rotate(-10 350 300)"/></g>
+  <g><ellipse cx="190" cy="180" rx="28" ry="17" fill="#22c55e" transform="rotate(-20 190 180)"/><ellipse cx="330" cy="150" rx="20" ry="13" fill="#4ade80" transform="rotate(15 330 150)"/><ellipse cx="350" cy="300" rx="29" ry="18" fill="#22c55e" transform="rotate(-10 350 300)"/><ellipse cx="215" cy="330" rx="16" ry="10" fill="#4ade80" transform="rotate(25 215 330)"/><ellipse cx="160" cy="275" rx="12" ry="8" fill="#86efac" transform="rotate(-30 160 275)"/><ellipse cx="300" cy="230" rx="10" ry="7" fill="#86efac"/></g>
+  <ellipse cx="256" cy="256" rx="228" ry="58" fill="none" stroke="url(#g)" stroke-width="9" opacity=".85" transform="rotate(-14 256 256)"/>
+  <circle cx="44" cy="320" r="13" fill="#65e572" stroke="#050a14" stroke-width="5"/>
 </svg>
