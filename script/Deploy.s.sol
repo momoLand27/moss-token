@@ -2,13 +2,13 @@
 pragma solidity ^0.8.24;
 
 import {Script, console} from "forge-std/Script.sol";
-import {Chonk} from "../src/Chonk.sol";
+import {Sprout} from "../src/Sprout.sol";
 
 contract Deploy is Script {
-    function run() external returns (Chonk chonk) {
+    function run() external returns (Sprout sprout) {
         vm.startBroadcast();
-        chonk = new Chonk(msg.sender);
+        sprout = new Sprout(msg.sender);
         vm.stopBroadcast();
-        console.log("CHONK deployed at:", address(chonk));
+        console.log("SPROUT deployed at:", address(sprout));
     }
 }
