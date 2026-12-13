@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chonky Cat ($CHONK) — The Thiccest Cat on Ethereum</title>
+<meta name="description" content="$CHONK: fixed supply, no taxes, no owner. Just one very large cat on Ethereum.">
+<link rel="icon" href="logo.svg">
+<style>
+:root{--ink:#2b2d42;--orange:#ff9f1c;--yellow:#ffe066;--pink:#ff5d8f;--cream:#fff3e0}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;background:var(--cream);color:var(--ink)}
+header{background:linear-gradient(180deg,var(--yellow),var(--orange));text-align:center;padding:48px 20px 64px;border-bottom:8px solid var(--ink)}
+header img{width:220px;animation:wobble 2.5s ease-in-out infinite}
+@keyframes wobble{0%,100%{transform:scale(1,1)}50%{transform:scale(1.08,.94)}}
+h1{font-size:clamp(2.5rem,8vw,5rem);text-shadow:4px 4px 0 #fff}
+.tag{font-size:1.4rem;margin:8px 0 24px}
+.btn{display:inline-block;padding:14px 28px;margin:6px;border:4px solid var(--ink);border-radius:999px;background:var(--pink);color:#fff;font-weight:bold;text-decoration:none;box-shadow:4px 4px 0 var(--ink)}
+.btn.alt{background:#fff;color:var(--ink)}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+section{max-width:960px;margin:0 auto;padding:56px 20px;text-align:center}
+h2{font-size:2.4rem;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{background:#fff;border:4px solid var(--ink);border-radius:20px;padding:24px;box-shadow:6px 6px 0 var(--ink)}
+.card b{display:block;font-size:1.8rem;color:#e8741a}
+.ca{font-family:monospace;background:#fff;border:3px dashed var(--ink);padding:12px;border-radius:12px;word-break:break-all;cursor:pointer}
+ol{text-align:left;max-width:560px;margin:0 auto;font-size:1.2rem;line-height:2}
+footer{background:var(--ink);color:#fff;text-align:center;padding:28px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.svg" alt="Chonky Cat logo">
+  <h1>$CHONK</h1>
+  <p class="tag">Chonky Cat — the thiccest cat on Ethereum. Oh lawd, he comin'.</p>
+  <a class="btn" href="#buy">Buy $CHONK</a>
+  <a class="btn alt" href="#" id="twitter">X / Twitter</a>
+  <a class="btn alt" href="#" id="telegram">Telegram</a>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p style="font-size:1.25rem;line-height:1.7">Dogs had their run. Frogs had their run. Now the floor is about to break because a very large cat just sat on it. $CHONK is a community meme coin with no taxes, no owner keys and no hidden mint. Just snacks, naps and number go up.</p>
+</section>
+
+<section>
+  <h2>Chonkenomics</h2>
+  <div class="grid">
+    <div class="card"><b>420.69B</b>Total supply</div>
+    <div class="card"><b>0%</b>Buy / sell tax</div>
+    <div class="card"><b>No owner</b>Contract has no admin keys</div>
+    <div class="card"><b>Fixed</b>No mint function, ever</div>
+  </div>
+  <p style="margin-top:28px">Contract address (click to copy):</p>
+  <p class="ca" id="ca">Coming soon</p>
+</section>
+
+<section id="buy">
+  <h2>How to buy</h2>
+  <ol>
+    <li>Get a wallet like MetaMask or Rabby.</li>
+    <li>Fund it with ETH.</li>
+    <li>Open Uniswap and paste the $CHONK contract address.</li>
+    <li>Swap ETH for $CHONK and join the chonk.</li>
+  </ol>
+</section>
+
+<footer>$CHONK is a meme coin with no intrinsic value or expectation of financial return. It is for entertainment only. Not financial advice.</footer>
+<script>
+const ca=document.getElementById('ca');
+ca.onclick=()=>{if(ca.textContent.startsWith('0x'))navigator.clipboard.writeText(ca.textContent)};
+</script>
+</body>
+</html>
