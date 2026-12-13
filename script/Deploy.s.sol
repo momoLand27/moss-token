@@ -2,13 +2,13 @@
 pragma solidity ^0.8.24;
 
 import {Script, console} from "forge-std/Script.sol";
-import {Sprout} from "../src/Sprout.sol";
+import {Moss} from "../src/Moss.sol";
 
 contract Deploy is Script {
-    function run() external returns (Sprout sprout) {
+    function run() external returns (Moss moss) {
         vm.startBroadcast();
-        sprout = new Sprout(msg.sender);
+        moss = new Moss(msg.sender);
         vm.stopBroadcast();
-        console.log("SPROUT deployed at:", address(sprout));
+        console.log("MOSS deployed at:", address(moss));
     }
 }
